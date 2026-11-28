@@ -1,0 +1,301 @@
+﻿CustomerID;Age;Region;Product;RevenuePLN;ContactCount;Channel;CustomerStatus;JoinDate;LastContactDate
+C0001;53;Lubelskie;Karta kredytowa;60;3;Chat;Zagrożony odejściem;2021-04-01;2021-05-22
+C0002;22;Śląskie;Konto;100;7;Bankowość internetowa;Zagrożony odejściem;2020-12-22;2025-09-15
+C0003;43;Lubuskie;Karta kredytowa;900;18;Oddział;Aktywny;2020-04-18;2026-08-03
+C0004;72;Warmińsko-Mazurskie;Kredyt gotówkowy;60;6;Oddział;Aktywny;2021-10-15;2025-09-13
+C0005;30;Zachodniopomorskie;Kredyt gotówkowy;150;1;Chat;Do kontaktu;2021-01-14;2025-04-19
+C0006;66;Małopolskie;Lokata;200;11;Bankowość internetowa;Nieaktywny;2026-01-05;2026-03-09
+C0007;47;Kujawsko-Pomorskie;Konto;120;3;Aplikacja mobilna;Nowy;2020-10-11;2021-04-16
+C0008;38;Zachodniopomorskie;Kredyt gotówkowy;100;8;Chat;Aktywny;2025-01-31;2026-02-08
+C0009;49;Pomorskie;Konto oszczędnościowe;450;8;Chat;Zagrożony odejściem;2021-12-01;2024-11-28
+C0010;59;Mazowieckie;Karta kredytowa;15;10;Aplikacja mobilna;Nowy;2022-06-18;2026-04-20
+C0011;58;Łódzkie;Ubezpieczenie;1200;12;Chat;Do kontaktu;2020-09-28;2023-02-09
+C0012;35;Lubelskie;Ubezpieczenie;150;18;Aplikacja mobilna;Zagrożony odejściem;2021-08-08;2023-02-01
+C0013;46;Wielkopolskie;Lokata;1200;2;Telefon;Aktywny;2024-06-23;2025-06-28
+C0014;38;Lubuskie;Lokata;25;12;Aplikacja mobilna;Zagrożony odejściem;2021-09-18;2025-03-26
+C0015;50;Śląskie;Ubezpieczenie;40;17;Oddział;Nowy;2025-04-01;2026-09-24
+C0016;73;Pomorskie;Konto oszczędnościowe;0;8;Bankowość internetowa;Nieaktywny;2021-04-01;2022-11-23
+C0017;56;Łódzkie;Karta kredytowa;300;5;Bankowość internetowa;Zagrożony odejściem;2025-09-10;2025-11-03
+C0018;59;Świętokrzyskie;Konto;40;11;Oddział;Nieaktywny;2020-01-03;2026-09-21
+C0019;28;Małopolskie;Ubezpieczenie;1200;2;Bankowość internetowa;Nieaktywny;2020-08-25;2023-05-08
+C0020;78;Pomorskie;Kredyt gotówkowy;600;6;Bankowość internetowa;Nieaktywny;2021-06-09;2025-02-19
+C0021;65;Opolskie;Lokata;900;3;E-mail;Nieaktywny;2023-06-30;2025-09-24
+C0022;20;Lubelskie;Lokata;120;0;Telefon;Aktywny;2020-09-19;2024-07-04
+C0023;22;Warmińsko-Mazurskie;Konto;120;8;Chat;Do kontaktu;2022-07-26;2022-12-11
+C0024;34;Świętokrzyskie;Karta kredytowa;1200;13;E-mail;Aktywny;2022-05-27;2025-06-04
+C0025;63;Lubuskie;Konto oszczędnościowe;900;1;Chat;Aktywny;2021-02-01;2025-12-02
+C0026;61;Dolnośląskie;Karta kredytowa;100;6;Bankowość internetowa;Do kontaktu;2020-09-05;2025-03-12
+C0027;41;Podkarpackie;Konto oszczędnościowe;120;2;Aplikacja mobilna;Zagrożony odejściem;2021-07-28;2023-12-09
+C0028;19;Małopolskie;Karta kredytowa;80;13;Aplikacja mobilna;Do kontaktu;2021-02-05;2021-08-31
+C0029;25;Pomorskie;Konto oszczędnościowe;0;12;Oddział;Do kontaktu;2022-05-25;2024-08-23
+C0030;80;Wielkopolskie;Karta kredytowa;200;6;Telefon;Zagrożony odejściem;2023-03-14;2025-07-27
+C0031;58;Mazowieckie;Konto;1200;16;Bankowość internetowa;Nieaktywny;2026-01-29;2026-03-01
+C0032;28;Pomorskie;Konto;25;7;Aplikacja mobilna;Aktywny;2020-08-20;2026-05-01
+C0033;23;Małopolskie;Konto oszczędnościowe;250;8;E-mail;Nowy;2026-05-22;2026-07-24
+C0034;68;Wielkopolskie;Ubezpieczenie;200;14;Oddział;Aktywny;2022-09-04;2024-02-29
+C0035;30;Małopolskie;Lokata;100;16;Oddział;Nieaktywny;2020-02-08;2025-03-30
+C0036;49;Zachodniopomorskie;Kredyt gotówkowy;80;14;Bankowość internetowa;Nowy;2023-11-30;2024-04-18
+C0037;56;Dolnośląskie;Karta kredytowa;150;3;Telefon;Zagrożony odejściem;2025-12-06;2025-12-10
+C0038;54;Łódzkie;Ubezpieczenie;250;6;Chat;Nowy;2021-09-28;2023-04-08
+C0039;50;Mazowieckie;Konto;600;8;Telefon;Aktywny;2025-09-01;2026-05-09
+C0040;51;Pomorskie;Ubezpieczenie;900;17;Chat;Do kontaktu;2023-09-28;2024-06-21
+C0041;32;Małopolskie;Ubezpieczenie;60;17;Telefon;Nowy;2026-04-16;2026-04-18
+C0042;36;Lubuskie;Karta kredytowa;15;9;Oddział;Aktywny;2026-07-13;2026-09-21
+C0043;49;Dolnośląskie;Kredyt gotówkowy;600;4;E-mail;Nieaktywny;2024-01-05;2025-03-10
+C0044;21;Pomorskie;Ubezpieczenie;250;13;Chat;Nieaktywny;2021-12-26;2024-04-18
+C0045;31;Podlaskie;Konto;1200;7;E-mail;Do kontaktu;2022-12-28;2023-11-19
+C0046;47;Lubelskie;Konto;100;12;Oddział;Nowy;2023-12-03;2025-08-19
+C0047;62;Podlaskie;Ubezpieczenie;250;0;Telefon;Nowy;2020-10-11;2023-11-28
+C0048;51;Mazowieckie;Konto;600;11;Chat;Nowy;2022-01-01;2025-04-04
+C0049;83;Dolnośląskie;Konto oszczędnościowe;100;8;Telefon;Do kontaktu;2024-11-22;2026-08-04
+C0050;43;Zachodniopomorskie;Konto oszczędnościowe;25;10;Bankowość internetowa;Nowy;2020-01-07;2025-11-05
+C0051;56;Kujawsko-Pomorskie;Ubezpieczenie;600;10;Aplikacja mobilna;Nowy;2021-05-25;2025-06-07
+C0052;42;Lubuskie;Ubezpieczenie;450;5;Bankowość internetowa;Zagrożony odejściem;2026-03-20;2026-04-21
+C0053;18;Kujawsko-Pomorskie;Kredyt gotówkowy;100;13;Bankowość internetowa;Zagrożony odejściem;2023-05-17;2025-08-25
+C0054;74;Opolskie;Ubezpieczenie;100;16;Aplikacja mobilna;Nieaktywny;2023-08-12;2026-03-21
+C0055;83;Warmińsko-Mazurskie;Konto;120;9;E-mail;Nieaktywny;2020-12-13;2024-02-18
+C0056;23;Lubelskie;Konto oszczędnościowe;25;14;Aplikacja mobilna;Zagrożony odejściem;2021-08-26;2021-10-15
+C0057;67;Świętokrzyskie;Konto oszczędnościowe;120;4;Chat;Aktywny;2022-03-07;2026-03-17
+C0058;46;Pomorskie;Ubezpieczenie;900;1;Bankowość internetowa;Nieaktywny;2021-03-12;2025-12-17
+C0059;35;Opolskie;Ubezpieczenie;250;14;Bankowość internetowa;Zagrożony odejściem;2021-05-12;2023-12-02
+C0060;75;Pomorskie;Ubezpieczenie;1200;14;Oddział;Nieaktywny;2024-10-13;2026-04-27
+C0061;80;Lubelskie;Kredyt gotówkowy;900;2;Chat;Nowy;2023-02-09;2026-01-11
+C0062;60;Warmińsko-Mazurskie;Lokata;25;4;E-mail;Nieaktywny;2022-08-18;2024-02-25
+C0063;37;Łódzkie;Konto;600;13;Oddział;Zagrożony odejściem;2024-04-17;2026-03-28
+C0064;25;Łódzkie;Konto oszczędnościowe;450;18;Chat;Aktywny;2025-03-23;2026-05-22
+C0065;79;Śląskie;Kredyt gotówkowy;200;12;Aplikacja mobilna;Zagrożony odejściem;2026-06-16;2026-09-21
+C0066;46;Świętokrzyskie;Karta kredytowa;150;13;Aplikacja mobilna;Aktywny;2026-02-14;2026-09-06
+C0067;69;Pomorskie;Konto oszczędnościowe;60;17;Telefon;Do kontaktu;2024-05-11;2025-04-20
+C0068;28;Lubuskie;Karta kredytowa;900;5;Telefon;Nowy;2026-08-21;2026-08-24
+C0069;45;Opolskie;Kredyt gotówkowy;250;12;Oddział;Do kontaktu;2024-04-01;2025-03-02
+C0070;78;Śląskie;Ubezpieczenie;15;11;E-mail;Aktywny;2022-10-30;2023-04-15
+C0071;49;Łódzkie;Konto;60;7;E-mail;Do kontaktu;2020-06-13;2020-10-18
+C0072;45;Opolskie;Ubezpieczenie;150;11;E-mail;Zagrożony odejściem;2021-04-13;2024-06-11
+C0073;38;Kujawsko-Pomorskie;Konto;0;9;Bankowość internetowa;Do kontaktu;2026-10-23;2026-10-23
+C0074;43;Małopolskie;Lokata;120;3;Chat;Nowy;2024-06-12;2026-06-14
+C0075;23;Zachodniopomorskie;Lokata;600;11;Telefon;Zagrożony odejściem;2026-09-25;2026-10-02
+C0076;71;Świętokrzyskie;Konto;600;11;Chat;Do kontaktu;2023-10-29;2023-11-23
+C0077;40;Podkarpackie;Lokata;1200;14;Aplikacja mobilna;Zagrożony odejściem;2021-09-18;2024-02-26
+C0078;49;Małopolskie;Kredyt gotówkowy;900;7;Aplikacja mobilna;Zagrożony odejściem;2023-01-04;2024-10-25
+C0079;21;Świętokrzyskie;Kredyt gotówkowy;80;15;E-mail;Nowy;2024-04-01;2025-03-11
+C0080;53;Podkarpackie;Lokata;0;16;E-mail;Aktywny;2022-11-24;2024-10-21
+C0081;70;Świętokrzyskie;Lokata;120;15;Chat;Do kontaktu;2022-09-15;2026-09-28
+C0082;29;Kujawsko-Pomorskie;Karta kredytowa;450;7;Oddział;Zagrożony odejściem;2025-01-09;2025-01-26
+C0083;85;Zachodniopomorskie;Konto oszczędnościowe;250;11;Chat;Do kontaktu;2024-02-20;2025-06-18
+C0084;50;Lubelskie;Konto;100;10;Telefon;Zagrożony odejściem;2023-01-14;2024-10-02
+C0085;45;Świętokrzyskie;Kredyt gotówkowy;200;3;E-mail;Nowy;2022-01-28;2023-02-24
+C0086;40;Kujawsko-Pomorskie;Konto;60;8;Telefon;Aktywny;2022-07-20;2024-07-28
+C0087;34;Świętokrzyskie;Konto;0;18;Oddział;Do kontaktu;2026-03-16;2026-05-29
+C0088;61;Pomorskie;Konto;150;15;Telefon;Aktywny;2025-05-14;2026-08-08
+C0089;27;Mazowieckie;Karta kredytowa;60;18;Oddział;Aktywny;2024-06-29;2025-11-14
+C0090;71;Lubelskie;Lokata;450;14;Aplikacja mobilna;Nowy;2022-10-13;2023-06-12
+C0091;57;Mazowieckie;Lokata;40;6;Chat;Nieaktywny;2026-08-07;2026-09-30
+C0092;28;Pomorskie;Karta kredytowa;80;17;Telefon;Nieaktywny;2022-12-19;2026-09-01
+C0093;75;Świętokrzyskie;Kredyt gotówkowy;15;7;Oddział;Nowy;2020-01-11;2024-08-10
+C0094;47;Podkarpackie;Ubezpieczenie;100;13;Telefon;Zagrożony odejściem;2025-02-02;2025-04-15
+C0095;37;Podkarpackie;Karta kredytowa;25;1;E-mail;Nowy;2022-07-09;2026-02-24
+C0096;54;Opolskie;Konto;900;9;Chat;Do kontaktu;2026-09-03;2026-10-20
+C0097;81;Opolskie;Konto;15;13;Chat;Nowy;2023-01-20;2025-11-09
+C0098;21;Małopolskie;Karta kredytowa;0;8;Bankowość internetowa;Aktywny;2026-10-08;2026-10-16
+C0099;84;Opolskie;Kredyt gotówkowy;80;18;Aplikacja mobilna;Do kontaktu;2021-12-18;2024-08-07
+C0100;62;Lubuskie;Kredyt gotówkowy;250;3;E-mail;Nowy;2021-01-08;2026-04-17
+C0101;81;Kujawsko-Pomorskie;Ubezpieczenie;450;17;Telefon;Do kontaktu;2024-08-13;2026-07-24
+C0102;50;Warmińsko-Mazurskie;Konto;450;16;Telefon;Zagrożony odejściem;2020-12-26;2024-07-06
+C0103;24;Łódzkie;Lokata;300;15;Chat;Do kontaktu;2025-03-07;2026-05-04
+C0104;52;Wielkopolskie;Kredyt gotówkowy;900;15;Telefon;Aktywny;2020-07-30;2022-11-10
+C0105;38;Kujawsko-Pomorskie;Lokata;0;17;Aplikacja mobilna;Aktywny;2022-09-07;2026-08-30
+C0106;77;Dolnośląskie;Ubezpieczenie;60;15;Chat;Nowy;2022-07-09;2023-02-26
+C0107;52;Lubuskie;Konto oszczędnościowe;1200;7;Aplikacja mobilna;Zagrożony odejściem;2025-09-15;2026-09-11
+C0108;42;Wielkopolskie;Konto;150;13;Oddział;Zagrożony odejściem;2021-08-15;2023-10-09
+C0109;54;Kujawsko-Pomorskie;Lokata;1200;4;Aplikacja mobilna;Zagrożony odejściem;2022-12-30;2023-01-04
+C0110;60;Podlaskie;Konto oszczędnościowe;250;6;Chat;Nieaktywny;2025-06-06;2025-11-29
+C0111;47;Lubuskie;Konto;250;15;Chat;Do kontaktu;2026-05-31;2026-09-06
+C0112;37;Świętokrzyskie;Konto;60;16;Bankowość internetowa;Nowy;2024-04-30;2026-03-10
+C0113;30;Opolskie;Konto;60;13;Chat;Nieaktywny;2021-02-15;2026-01-23
+C0114;51;Warmińsko-Mazurskie;Lokata;450;2;Oddział;Zagrożony odejściem;2020-11-02;2026-02-07
+C0115;80;Mazowieckie;Lokata;25;7;Chat;Nowy;2024-04-05;2025-02-23
+C0116;29;Lubuskie;Konto;40;14;E-mail;Nowy;2022-07-20;2026-09-26
+C0117;59;Mazowieckie;Kredyt gotówkowy;300;11;Aplikacja mobilna;Nieaktywny;2020-04-28;2020-11-02
+C0118;70;Pomorskie;Karta kredytowa;80;2;Bankowość internetowa;Do kontaktu;2022-09-27;2025-09-18
+C0119;36;Lubelskie;Konto oszczędnościowe;150;14;Oddział;Aktywny;2022-09-13;2025-06-28
+C0120;38;Małopolskie;Konto oszczędnościowe;300;18;Oddział;Do kontaktu;2025-03-20;2026-01-08
+C0121;56;Łódzkie;Konto oszczędnościowe;1200;3;E-mail;Do kontaktu;2022-10-21;2025-05-13
+C0122;55;Kujawsko-Pomorskie;Konto;450;8;Telefon;Zagrożony odejściem;2026-05-31;2026-08-30
+C0123;54;Lubelskie;Lokata;300;7;Chat;Nieaktywny;2020-07-19;2026-02-12
+C0124;35;Dolnośląskie;Ubezpieczenie;15;9;Aplikacja mobilna;Aktywny;2022-10-23;2026-08-11
+C0125;34;Małopolskie;Kredyt gotówkowy;250;13;E-mail;Nieaktywny;2026-07-01;2026-08-16
+C0126;64;Podkarpackie;Karta kredytowa;150;15;Oddział;Nowy;2021-06-25;2025-11-21
+C0127;27;Wielkopolskie;Karta kredytowa;450;17;Oddział;Aktywny;2021-04-16;2023-12-01
+C0128;51;Dolnośląskie;Konto oszczędnościowe;300;8;Bankowość internetowa;Do kontaktu;2024-06-04;2024-06-18
+C0129;47;Świętokrzyskie;Konto;250;7;Chat;Aktywny;2024-03-01;2024-06-19
+C0130;70;Dolnośląskie;Karta kredytowa;15;1;Oddział;Do kontaktu;2025-03-16;2026-01-19
+C0131;48;Wielkopolskie;Konto oszczędnościowe;900;11;Chat;Zagrożony odejściem;2021-04-20;2021-11-05
+C0132;37;Lubuskie;Ubezpieczenie;40;15;Bankowość internetowa;Do kontaktu;2024-09-12;2026-05-06
+C0133;65;Łódzkie;Konto oszczędnościowe;900;7;Oddział;Aktywny;2023-02-19;2023-04-27
+C0134;63;Mazowieckie;Konto oszczędnościowe;150;6;Telefon;Do kontaktu;2024-02-13;2025-08-23
+C0135;20;Mazowieckie;Kredyt gotówkowy;120;4;Bankowość internetowa;Nieaktywny;2021-01-10;2023-05-28
+C0136;45;Lubelskie;Kredyt gotówkowy;60;0;Oddział;Nieaktywny;2020-10-08;2023-02-03
+C0137;50;Pomorskie;Konto;0;4;Telefon;Nowy;2021-06-16;2024-06-26
+C0138;59;Śląskie;Karta kredytowa;150;1;E-mail;Do kontaktu;2022-09-01;2025-12-19
+C0139;26;Świętokrzyskie;Konto oszczędnościowe;300;16;Bankowość internetowa;Aktywny;2025-11-24;2026-01-21
+C0140;46;Mazowieckie;Ubezpieczenie;200;14;Chat;Aktywny;2025-01-25;2026-06-24
+C0141;69;Lubuskie;Ubezpieczenie;40;15;Chat;Do kontaktu;2020-09-06;2026-01-19
+C0142;59;Wielkopolskie;Konto;60;8;Bankowość internetowa;Zagrożony odejściem;2020-10-28;2021-09-23
+C0143;59;Podlaskie;Lokata;200;14;Bankowość internetowa;Zagrożony odejściem;2026-02-24;2026-08-25
+C0144;32;Łódzkie;Konto oszczędnościowe;900;7;Aplikacja mobilna;Nowy;2024-10-28;2025-02-06
+C0145;71;Dolnośląskie;Kredyt gotówkowy;600;10;Chat;Nowy;2025-01-31;2026-03-15
+C0146;78;Małopolskie;Konto;25;2;Aplikacja mobilna;Aktywny;2024-03-13;2024-08-16
+C0147;34;Mazowieckie;Lokata;250;3;Aplikacja mobilna;Nowy;2024-03-06;2026-06-15
+C0148;24;Kujawsko-Pomorskie;Lokata;200;11;Telefon;Zagrożony odejściem;2024-09-28;2026-10-06
+C0149;37;Świętokrzyskie;Karta kredytowa;40;11;Bankowość internetowa;Nowy;2025-09-09;2025-12-26
+C0150;53;Lubelskie;Konto oszczędnościowe;0;8;Telefon;Nieaktywny;2021-04-15;2025-07-24
+C0151;61;Zachodniopomorskie;Konto;80;4;Bankowość internetowa;Do kontaktu;2023-01-24;2024-10-17
+C0152;21;Małopolskie;Ubezpieczenie;100;12;Aplikacja mobilna;Do kontaktu;2020-10-12;2022-05-16
+C0153;65;Kujawsko-Pomorskie;Ubezpieczenie;250;18;Bankowość internetowa;Aktywny;2023-10-28;2024-09-14
+C0154;38;Mazowieckie;Ubezpieczenie;25;8;Aplikacja mobilna;Do kontaktu;2020-08-03;2022-05-02
+C0155;74;Lubuskie;Kredyt gotówkowy;100;16;Telefon;Nowy;2025-06-12;2026-04-18
+C0156;54;Świętokrzyskie;Lokata;200;1;E-mail;Do kontaktu;2024-10-26;2025-02-16
+C0157;18;Łódzkie;Kredyt gotówkowy;100;4;Oddział;Nowy;2026-09-20;2026-09-23
+C0158;18;Świętokrzyskie;Ubezpieczenie;600;5;E-mail;Do kontaktu;2023-09-05;2024-05-07
+C0159;82;Zachodniopomorskie;Konto;450;1;Aplikacja mobilna;Aktywny;2025-12-21;2026-04-17
+C0160;58;Lubuskie;Lokata;450;13;Oddział;Aktywny;2025-02-26;2025-05-16
+C0161;59;Pomorskie;Lokata;900;11;Telefon;Do kontaktu;2024-07-17;2024-08-07
+C0162;73;Podlaskie;Lokata;25;12;Oddział;Nowy;2021-03-09;2023-11-30
+C0163;39;Małopolskie;Lokata;40;16;Bankowość internetowa;Nieaktywny;2022-06-26;2024-05-08
+C0164;36;Lubelskie;Konto;60;8;E-mail;Nieaktywny;2023-12-02;2025-11-20
+C0165;27;Pomorskie;Ubezpieczenie;1200;14;Bankowość internetowa;Zagrożony odejściem;2026-10-03;2026-10-07
+C0166;59;Warmińsko-Mazurskie;Karta kredytowa;900;2;Aplikacja mobilna;Do kontaktu;2025-01-12;2026-08-13
+C0167;25;Zachodniopomorskie;Lokata;25;9;Aplikacja mobilna;Do kontaktu;2023-05-25;2024-12-07
+C0168;65;Kujawsko-Pomorskie;Konto;25;16;Aplikacja mobilna;Do kontaktu;2020-06-03;2021-01-22
+C0169;23;Opolskie;Lokata;100;10;Bankowość internetowa;Do kontaktu;2026-07-05;2026-09-13
+C0170;25;Opolskie;Konto;250;2;Bankowość internetowa;Nieaktywny;2025-08-15;2025-10-31
+C0171;74;Opolskie;Lokata;80;11;Oddział;Nowy;2020-06-09;2023-03-20
+C0172;61;Mazowieckie;Ubezpieczenie;250;2;Oddział;Aktywny;2024-05-05;2025-06-27
+C0173;67;Kujawsko-Pomorskie;Kredyt gotówkowy;60;10;Telefon;Zagrożony odejściem;2026-04-04;2026-09-24
+C0174;62;Kujawsko-Pomorskie;Ubezpieczenie;450;4;Bankowość internetowa;Aktywny;2021-08-02;2026-09-22
+C0175;66;Warmińsko-Mazurskie;Karta kredytowa;25;13;Bankowość internetowa;Nowy;2023-06-22;2026-08-09
+C0176;57;Pomorskie;Karta kredytowa;250;15;E-mail;Nieaktywny;2020-03-15;2024-04-08
+C0177;27;Kujawsko-Pomorskie;Konto;15;10;Bankowość internetowa;Nieaktywny;2021-07-17;2022-05-30
+C0178;37;Pomorskie;Karta kredytowa;80;14;Telefon;Do kontaktu;2026-09-12;2026-10-06
+C0179;48;Opolskie;Lokata;200;14;E-mail;Zagrożony odejściem;2024-02-01;2025-12-24
+C0180;78;Łódzkie;Kredyt gotówkowy;900;14;Oddział;Do kontaktu;2022-09-06;2024-05-31
+C0181;71;Pomorskie;Karta kredytowa;60;8;Telefon;Do kontaktu;2025-08-21;2026-05-18
+C0182;31;Dolnośląskie;Kredyt gotówkowy;25;5;Oddział;Do kontaktu;2024-02-29;2025-09-18
+C0183;73;Małopolskie;Karta kredytowa;900;11;Telefon;Do kontaktu;2025-10-03;2025-12-17
+C0184;82;Zachodniopomorskie;Karta kredytowa;450;2;Oddział;Nieaktywny;2020-08-06;2025-01-15
+C0185;30;Warmińsko-Mazurskie;Karta kredytowa;60;1;Oddział;Do kontaktu;2020-04-25;2023-11-21
+C0186;78;Opolskie;Lokata;0;2;Telefon;Nowy;2021-07-22;2025-10-23
+C0187;85;Lubuskie;Konto;200;7;Oddział;Aktywny;2022-06-02;2023-04-04
+C0188;71;Opolskie;Konto;40;15;Bankowość internetowa;Zagrożony odejściem;2020-07-14;2023-03-17
+C0189;48;Wielkopolskie;Kredyt gotówkowy;600;0;Bankowość internetowa;Nowy;2020-03-08;2025-12-17
+C0190;71;Pomorskie;Ubezpieczenie;25;16;Oddział;Aktywny;2022-09-12;2025-11-23
+C0191;82;Śląskie;Konto oszczędnościowe;1200;1;Chat;Do kontaktu;2025-11-24;2026-08-29
+C0192;20;Zachodniopomorskie;Konto;300;7;Chat;Aktywny;2024-03-09;2024-11-23
+C0193;60;Wielkopolskie;Konto;300;17;Oddział;Nieaktywny;2026-07-11;2026-10-13
+C0194;41;Wielkopolskie;Konto;900;1;Oddział;Nieaktywny;2025-03-18;2026-07-21
+C0195;23;Warmińsko-Mazurskie;Kredyt gotówkowy;450;17;Aplikacja mobilna;Nowy;2020-06-28;2022-09-23
+C0196;54;Zachodniopomorskie;Konto;250;8;Telefon;Nowy;2020-05-29;2022-07-20
+C0197;74;Podlaskie;Kredyt gotówkowy;80;15;Chat;Do kontaktu;2024-11-24;2026-01-07
+C0198;84;Podkarpackie;Konto;600;2;Aplikacja mobilna;Zagrożony odejściem;2024-02-13;2026-09-16
+C0199;55;Warmińsko-Mazurskie;Konto;25;10;Chat;Nowy;2022-01-09;2025-01-30
+C0200;72;Pomorskie;Ubezpieczenie;900;11;Aplikacja mobilna;Aktywny;2023-06-09;2025-12-08
+C0201;53;Mazowieckie;Konto;450;11;Bankowość internetowa;Nieaktywny;2023-12-15;2026-05-23
+C0202;74;Mazowieckie;Karta kredytowa;25;7;Chat;Nowy;2020-05-07;2021-12-12
+C0203;22;Wielkopolskie;Ubezpieczenie;900;11;Oddział;Do kontaktu;2024-01-23;2025-02-18
+C0204;85;Zachodniopomorskie;Konto oszczędnościowe;250;8;E-mail;Aktywny;2020-11-10;2022-05-27
+C0205;81;Podlaskie;Lokata;40;8;Oddział;Do kontaktu;2020-04-16;2022-05-18
+C0206;54;Świętokrzyskie;Karta kredytowa;40;4;Telefon;Do kontaktu;2022-05-28;2025-11-01
+C0207;74;Małopolskie;Ubezpieczenie;250;11;Chat;Aktywny;2021-12-08;2025-12-07
+C0208;55;Kujawsko-Pomorskie;Karta kredytowa;80;11;Bankowość internetowa;Nieaktywny;2026-03-02;2026-07-18
+C0209;35;Lubelskie;Konto oszczędnościowe;0;11;Bankowość internetowa;Zagrożony odejściem;2021-05-12;2022-06-27
+C0210;34;Małopolskie;Konto;200;12;Chat;Do kontaktu;2024-02-20;2025-06-12
+C0211;70;Małopolskie;Karta kredytowa;250;2;Aplikacja mobilna;Do kontaktu;2025-11-23;2026-06-21
+C0212;34;Pomorskie;Karta kredytowa;600;16;Telefon;Aktywny;2025-10-20;2026-04-14
+C0213;56;Pomorskie;Karta kredytowa;250;7;Oddział;Zagrożony odejściem;2025-10-23;2026-01-09
+C0214;50;Łódzkie;Ubezpieczenie;150;4;Chat;Nowy;2023-03-09;2023-08-17
+C0215;82;Pomorskie;Lokata;60;5;Chat;Zagrożony odejściem;2025-12-25;2026-02-10
+C0216;23;Śląskie;Konto;15;18;Oddział;Nieaktywny;2026-10-14;2026-10-19
+C0217;21;Świętokrzyskie;Ubezpieczenie;200;9;Aplikacja mobilna;Nieaktywny;2026-06-01;2026-09-15
+C0218;76;Małopolskie;Ubezpieczenie;15;5;Aplikacja mobilna;Do kontaktu;2024-07-21;2025-05-21
+C0219;44;Warmińsko-Mazurskie;Lokata;60;10;Chat;Nowy;2025-06-06;2026-01-29
+C0220;34;Zachodniopomorskie;Lokata;40;10;E-mail;Do kontaktu;2023-11-15;2026-02-08
+C0221;75;Lubelskie;Karta kredytowa;40;1;Oddział;Do kontaktu;2021-05-16;2022-11-14
+C0222;38;Warmińsko-Mazurskie;Lokata;250;6;E-mail;Do kontaktu;2024-09-08;2025-05-20
+C0223;81;Kujawsko-Pomorskie;Konto oszczędnościowe;0;2;Aplikacja mobilna;Zagrożony odejściem;2025-10-09;2026-06-05
+C0224;45;Zachodniopomorskie;Konto;15;9;Aplikacja mobilna;Zagrożony odejściem;2025-02-15;2025-10-19
+C0225;19;Dolnośląskie;Konto oszczędnościowe;60;8;Chat;Nowy;2025-04-11;2026-01-28
+C0226;23;Podlaskie;Konto;100;11;Bankowość internetowa;Nowy;2024-07-09;2025-07-18
+C0227;82;Opolskie;Lokata;150;3;E-mail;Aktywny;2020-10-28;2025-02-26
+C0228;61;Zachodniopomorskie;Karta kredytowa;100;16;Aplikacja mobilna;Zagrożony odejściem;2024-06-01;2025-06-18
+C0229;22;Wielkopolskie;Ubezpieczenie;250;15;Bankowość internetowa;Do kontaktu;2020-06-13;2020-12-15
+C0230;83;Wielkopolskie;Kredyt gotówkowy;250;5;Aplikacja mobilna;Zagrożony odejściem;2021-09-02;2025-01-25
+C0231;61;Świętokrzyskie;Ubezpieczenie;200;15;Telefon;Nowy;2023-05-10;2026-09-06
+C0232;71;Kujawsko-Pomorskie;Ubezpieczenie;0;15;Oddział;Zagrożony odejściem;2023-09-18;2024-04-29
+C0233;24;Świętokrzyskie;Karta kredytowa;450;4;Chat;Nieaktywny;2026-06-23;2026-07-22
+C0234;32;Łódzkie;Konto;900;10;Aplikacja mobilna;Nieaktywny;2020-05-09;2026-10-10
+C0235;44;Lubuskie;Lokata;1200;1;Chat;Nieaktywny;2024-08-18;2026-07-26
+C0236;59;Świętokrzyskie;Lokata;450;10;E-mail;Do kontaktu;2025-10-25;2026-02-08
+C0237;63;Podkarpackie;Lokata;1200;6;E-mail;Nowy;2025-12-23;2026-06-16
+C0238;46;Kujawsko-Pomorskie;Kredyt gotówkowy;100;15;Oddział;Do kontaktu;2026-04-04;2026-06-19
+C0239;54;Dolnośląskie;Lokata;450;12;Oddział;Nieaktywny;2023-11-29;2025-06-11
+C0240;54;Małopolskie;Kredyt gotówkowy;900;8;Chat;Do kontaktu;2023-04-04;2023-06-29
+C0241;52;Podkarpackie;Karta kredytowa;40;18;E-mail;Nieaktywny;2022-05-26;2023-07-13
+C0242;46;Lubelskie;Konto;40;13;Oddział;Do kontaktu;2020-07-26;2026-07-10
+C0243;18;Pomorskie;Konto oszczędnościowe;1200;15;Chat;Nieaktywny;2021-02-15;2022-09-01
+C0244;54;Mazowieckie;Konto;120;17;Chat;Aktywny;2023-03-22;2025-01-07
+C0245;40;Mazowieckie;Konto oszczędnościowe;1200;5;Chat;Nowy;2021-12-18;2024-04-21
+C0246;56;Dolnośląskie;Kredyt gotówkowy;200;14;Chat;Zagrożony odejściem;2020-06-02;2020-07-09
+C0247;35;Opolskie;Kredyt gotówkowy;100;3;Oddział;Nieaktywny;2025-11-17;2026-07-27
+C0248;41;Śląskie;Ubezpieczenie;250;9;Bankowość internetowa;Nieaktywny;2025-02-22;2025-11-12
+C0249;69;Lubuskie;Lokata;250;2;Aplikacja mobilna;Aktywny;2021-12-19;2025-05-23
+C0250;79;Warmińsko-Mazurskie;Karta kredytowa;0;8;Aplikacja mobilna;Nieaktywny;2022-01-26;2022-11-09
+C0251;60;Kujawsko-Pomorskie;Lokata;0;8;Chat;Nowy;2025-01-03;2025-10-03
+C0252;33;Opolskie;Kredyt gotówkowy;80;12;Chat;Zagrożony odejściem;2022-08-25;2022-12-30
+C0253;55;Zachodniopomorskie;Lokata;120;7;E-mail;Do kontaktu;2023-06-27;2024-02-22
+C0254;65;Lubuskie;Ubezpieczenie;1200;17;Chat;Nieaktywny;2021-09-19;2024-04-07
+C0255;28;Opolskie;Lokata;300;2;Bankowość internetowa;Aktywny;2022-10-10;2026-08-03
+C0256;43;Wielkopolskie;Karta kredytowa;250;16;Aplikacja mobilna;Aktywny;2020-09-09;2026-05-11
+C0257;80;Małopolskie;Lokata;900;1;Aplikacja mobilna;Nieaktywny;2022-04-21;2026-04-28
+C0258;76;Mazowieckie;Lokata;900;9;Chat;Aktywny;2025-10-03;2026-05-03
+C0259;18;Łódzkie;Lokata;25;1;Aplikacja mobilna;Nowy;2024-06-09;2025-02-24
+C0260;25;Małopolskie;Konto oszczędnościowe;15;9;Aplikacja mobilna;Nieaktywny;2020-09-18;2026-10-13
+C0261;71;Zachodniopomorskie;Konto oszczędnościowe;900;12;Aplikacja mobilna;Aktywny;2021-07-08;2025-10-23
+C0262;62;Dolnośląskie;Karta kredytowa;450;16;E-mail;Nieaktywny;2026-01-17;2026-03-26
+C0263;56;Opolskie;Ubezpieczenie;600;17;Aplikacja mobilna;Nieaktywny;2020-01-15;2020-04-17
+C0264;62;Wielkopolskie;Kredyt gotówkowy;100;3;Telefon;Do kontaktu;2022-10-10;2025-05-10
+C0265;44;Małopolskie;Konto;15;14;Bankowość internetowa;Aktywny;2020-03-05;2022-11-15
+C0266;69;Opolskie;Karta kredytowa;100;1;E-mail;Zagrożony odejściem;2022-09-29;2022-12-28
+C0267;58;Warmińsko-Mazurskie;Karta kredytowa;200;4;Chat;Zagrożony odejściem;2023-03-30;2024-07-21
+C0268;56;Podkarpackie;Konto;80;13;Bankowość internetowa;Do kontaktu;2022-06-24;2024-10-17
+C0269;66;Warmińsko-Mazurskie;Ubezpieczenie;600;13;E-mail;Nowy;2020-07-11;2024-05-21
+C0270;78;Lubelskie;Karta kredytowa;200;4;Aplikacja mobilna;Aktywny;2024-03-21;2024-09-25
+C0271;71;Wielkopolskie;Konto oszczędnościowe;120;8;E-mail;Nowy;2026-04-22;2026-08-05
+C0272;65;Małopolskie;Lokata;100;1;Oddział;Do kontaktu;2020-11-19;2025-12-05
+C0273;23;Małopolskie;Karta kredytowa;100;15;E-mail;Nowy;2026-10-13;2026-10-22
+C0274;45;Łódzkie;Ubezpieczenie;40;15;E-mail;Zagrożony odejściem;2023-05-26;2023-06-26
+C0275;48;Warmińsko-Mazurskie;Kredyt gotówkowy;450;14;Bankowość internetowa;Nowy;2022-04-17;2024-07-07
+C0276;64;Świętokrzyskie;Konto oszczędnościowe;40;15;Oddział;Nieaktywny;2023-06-17;2024-12-03
+C0277;70;Mazowieckie;Lokata;120;4;Telefon;Nowy;2024-02-27;2025-01-12
+C0278;71;Kujawsko-Pomorskie;Karta kredytowa;100;10;E-mail;Do kontaktu;2026-03-16;2026-08-12
+C0279;81;Warmińsko-Mazurskie;Kredyt gotówkowy;1200;15;Aplikacja mobilna;Nieaktywny;2026-05-22;2026-07-23
+C0280;35;Świętokrzyskie;Karta kredytowa;15;16;Telefon;Aktywny;2023-12-13;2024-11-23
+C0281;70;Wielkopolskie;Ubezpieczenie;120;2;Chat;Nieaktywny;2020-07-17;2020-08-12
+C0282;82;Opolskie;Kredyt gotówkowy;15;15;Chat;Do kontaktu;2020-02-07;2022-07-21
+C0283;70;Śląskie;Konto;150;17;Oddział;Aktywny;2020-03-05;2020-04-01
+C0284;73;Pomorskie;Konto;40;16;E-mail;Nieaktywny;2025-08-19;2026-10-09
+C0285;85;Podkarpackie;Kredyt gotówkowy;150;12;Telefon;Nowy;2022-02-25;2025-08-17
+C0286;49;Lubelskie;Kredyt gotówkowy;25;1;Telefon;Do kontaktu;2024-07-21;2025-11-03
+C0287;78;Mazowieckie;Ubezpieczenie;0;5;Telefon;Do kontaktu;2024-04-02;2025-04-23
+C0288;60;Dolnośląskie;Lokata;15;7;E-mail;Zagrożony odejściem;2024-11-12;2026-09-03
+C0289;23;Małopolskie;Ubezpieczenie;150;17;Bankowość internetowa;Aktywny;2025-05-01;2026-02-02
+C0290;58;Śląskie;Karta kredytowa;60;12;Telefon;Nowy;2022-01-04;2026-10-11
+C0291;48;Podlaskie;Ubezpieczenie;250;12;Chat;Nieaktywny;2021-10-27;2024-12-24
+C0292;62;Mazowieckie;Konto;600;7;Telefon;Nowy;2020-11-17;2026-06-30
+C0293;68;Warmińsko-Mazurskie;Konto;150;14;Aplikacja mobilna;Nieaktywny;2026-10-14;2026-10-26
+C0294;73;Pomorskie;Ubezpieczenie;450;2;Bankowość internetowa;Nowy;2023-12-28;2026-02-03
+C0295;27;Małopolskie;Kredyt gotówkowy;60;12;Chat;Nieaktywny;2022-10-06;2026-10-05
+C0296;64;Dolnośląskie;Konto;0;9;Aplikacja mobilna;Nowy;2024-05-14;2025-04-03
+C0297;34;Małopolskie;Karta kredytowa;600;14;Bankowość internetowa;Zagrożony odejściem;2023-01-09;2023-08-06
+C0298;31;Śląskie;Konto;300;17;Telefon;Zagrożony odejściem;2025-09-29;2026-04-25
+C0299;67;Śląskie;Kredyt gotówkowy;600;12;Telefon;Zagrożony odejściem;2026-09-15;2026-10-05
+C0300;84;Pomorskie;Ubezpieczenie;450;5;E-mail;Nowy;2022-09-21;2025-12-05
