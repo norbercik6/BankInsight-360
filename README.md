@@ -1,34 +1,91 @@
-# BankInsight-360
-Problem biznesowy
+BankInsight 360
 
-Zespół zarządzający potrzebuje przejrzystego raportu umożliwiającego monitorowanie wyników produktów bankowych, aktywności klientów i liczby kontaktów z obsługą.
+Banking Customer, Revenue & Service Analytics
 
-Cel
-Zaprojektowanie dashboardu KPI wspierającego identyfikację trendów i obszarów wymagających dalszej analizy.
+Portfolio Project | Business Analysis | Power BI | Excel | SQL | DAX
 
-Interesariusze
-*Kierownik sprzedaży
-*Kierownik obsługi klienta
-*Analityk biznesowy
-*Zespół raportowania
+Project Overview
 
-Zakres
-*Analiza przychodów według produktu i regionu
-*Analiza liczby kontaktów
-*Analiza statusów klientów
-*Porównanie wyników pomiędzy segmentami
+BankInsight 360 is a business intelligence case study designed to support management decisions within a fictional banking organization.
 
-Poza zakresem
-*Dostęp do rzeczywistych danych klientów
-*Ocena zdolności kredytowej
-*Automatyczne podejmowanie decyzji o produktach dla konkretnych osób
+The project focuses on customer segmentation, product revenue, customer activity and service channel performance.
 
-Kryteria akceptacji
-*Dashboard pokazuje uzgodnione KPI.
-*Filtry działają poprawnie.
-*Wyniki można uzgodnić z tabelą źródłową.
-*Dokumentacja definiuje sposób obliczania każdego KPI.
-*Wnioski są oparte na wynikach analizy, a nie na założeniach.
+Business Objectives
 
-Ograniczenia
-Analiza wykorzystuje dane syntetyczne i ma charakter demonstracyjny.
+Identify the highest-revenue banking products.
+
+Compare customer segments and regions.
+
+Monitor customer activity and status.
+
+Evaluate customer service contact volumes.
+
+Develop evidence-based business recommendations.
+
+Dataset
+
+300 synthetic customer records
+
+10 customer attributes
+
+Fully fictional banking data
+
+Tools and Technologies
+
+Excel — data preparation and validation
+
+Power BI — interactive dashboards
+
+DAX — business KPI calculations
+
+SQL — data analysis
+
+GitHub — project documentation
+
+Dashboard Preview
+
+Executive Overview
+
+
+
+Customer Insights
+
+
+
+Service & Channel Analytics
+
+
+
+Project Documentation
+
+Business Requirements
+
+KPI Definitions
+
+Data Dictionary
+
+Data Quality
+
+Executive Summary
+
+DAX Measures
+
+SQL Analysis
+
+How to Run
+
+Download the Excel dataset and Power BI report.
+
+Open the PBIX file in Power BI Desktop.
+
+Update the data source path if necessary.
+
+Refresh the report and explore the interactive filters.
+
+Author
+
+Junior Business Analyst portfolio project combining banking domain knowledge with business intelligence and data analytics.
+
+Disclaimer
+
+All data used in this project is synthetic. No real customer information or proprietary employer data is included.
